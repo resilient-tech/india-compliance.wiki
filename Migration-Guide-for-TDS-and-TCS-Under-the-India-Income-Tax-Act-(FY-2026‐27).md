@@ -6,7 +6,7 @@ India Compliance **v16.3.1** / **v15.27.1** (released 1 April 2026) has been upd
 
 ## 1. New Section Numbering System
 
-The familiar alphabetic TDS sections (194C, 194H, 194J, etc.) under the old Income Tax Act - 1961, have been replaced with **numeric codes** under the new Act.
+The familiar alphabetic TDS sections (194C, 194H, 194J, etc.) under the old Income Tax Act - 1961, have been replaced with **numeric codes** under the new Act. For example:
 
 | Old Section (IT Act 1961) | New Code (ITA 2025) | Description                                       |
 | ------------------------- | ------------------- | ------------------------------------------------- |
@@ -135,5 +135,6 @@ After updating, verify your Tax Withholding Categories to ensure the new codes a
 References:
 - https://www.incometaxindia.gov.in/w/section-393-5
 - https://www.incometaxindia.gov.in/documents/d/guest/en-notified-it-rules-2026-20-03-2026-pdf
+- https://www.incometaxindia.gov.in/documents/81799/11848482/FAQs-on-Interplay-and-Transition.pdf/05f80c1a-073c-a5d7-fb6f-55509242be53?t=1774082865717
 
 \*Available in [v16.3.1](https://github.com/resilient-tech/india-compliance/releases/tag/v16.3.1) and [v15.27.1](https://github.com/resilient-tech/india-compliance/releases/tag/v15.27.1) of India Compliance App.
