@@ -6,8 +6,7 @@ India Compliance **v16.3.1** / **v15.27.1** (released 1 April 2026) has been upd
 
 ## 1. New Section Numbering System
 
-The familiar alphabetic TDS sections (194C, 194H, 194J, etc.) under the old Income Tax Act, 1961 have been replaced with **numeric codes** under the new Act. For example:
-
+The familiar alphabetic TDS sections (194C, 194H, 194J, etc.) under the old Income Tax Act - 1961, have been replaced with **numeric codes** under the new Act.
 
 | Old Section (IT Act 1961) | New Code (ITA 2025) | Description                                       |
 | ------------------------- | ------------------- | ------------------------------------------------- |
@@ -26,32 +25,9 @@ The familiar alphabetic TDS sections (194C, 194H, 194J, etc.) under the old Inco
 | 195                       | 1057                | Other NR Payments                                 |
 | 194T                      | 1067                | Partner Remuneration                              |
 
-
 ---
 
-## 2. Descriptive Category Names
-
-Category names have been **simplified for readability**. The old `"TDS - SECTION - ENTITY"` naming convention is replaced with **descriptions - Entity**:
-
-
-| Old Name                     | New Name                                                    |
-| ---------------------------- | ----------------------------------------------------------- |
-| TDS - 194C - Company         | Payment to Contractors (Others) - Company                   |
-| TDS - 194C - Individual      | Payment to Contractors (Individual / HUF) - Individual      |
-| TDS - 194H - Individual      | Commission / Brokerage - Individual                         |
-| TDS - 194I(a) - Company      | Rent on Plant / Machinery - Company                         |
-| TDS - 194I(b) - Individual   | Rent on Land / Building / Furniture / Fitting - Individual  |
-| TDS - 194JA - Company        | Technical Fees - Company                                    |
-| TDS - 194JB - Individual     | Professional Fees - Individual                              |
-| TDS - 194Q - Company         | TDS on Purchase of Goods - Company                          |
-| TDS - 194DA - Individual     | Life Insurance Policy Payout - Individual                   |
-
-
-Note: For new installations only.Existing users have to rename them manually.
-
----
-
-## 3. New TDS Categories Added
+## 2. New TDS Categories Added
 
 Several **new categories** have been introduced under ITA 2025 that did not exist earlier:
 
@@ -85,11 +61,22 @@ Several **new categories** have been introduced under ITA 2025 that did not exis
 
 ---
 
+## 3. Updated TDS Rates for FY 2026-27
+
+The rates and thresholds have been updated as per the IT Rules 2026.
+
+> **No PAN / Invalid PAN** categories continue to attract a **20% withholding rate** across all sections as before.
+
+
+
+---
+
 ## 4. Old Section Preserved for Reference
 
 A new **read-only field** called **“Old Income Tax Section”** (`old_income_tax_section`) has been added to the Tax Withholding Category form. This stores the pre-FY 2026-27 section code (e.g., 194C, 194H) so you can trace each category back to the old Act for reference during the transition period.
 
-<img width="1615" height="764" alt="image" src="https://github.com/user-attachments/assets/69c45328-e12f-4843-b0bb-5f52b11f3a72" />
+<img width="1452" height="872" alt="image" src="https://github.com/user-attachments/assets/4ce30227-d0fe-4cb7-85e1-3a13f1c59b7b" />
+
 
 
 ---
@@ -108,13 +95,27 @@ The mapping is context-aware: for example, `194C - Individual` maps to code **10
 
 > **No action required from users** — your existing Tax Withholding Categories will be migrated seamlessly.
 
+
 ---
+## 6. Descriptive Category Names
 
-## 6. Updated TDS Rates for FY 2026-27
+Category names have been **simplified for readability**. The old `"TDS - SECTION - ENTITY"` naming convention is replaced with **descriptions - Entity**:
 
-All rate slabs in the new `tds_details.json` are set with effective dates of **1 April 2026 to 31 March 2027**. The rates and thresholds have been updated as per the IT Rules 2026.
 
-> **No PAN / Invalid PAN** categories continue to attract a **20% withholding rate** across all sections as before.
+| Old Name                     | New Name                                                    |
+| ---------------------------- | ----------------------------------------------------------- |
+| TDS - 194C - Company         | Payment to Contractors (Others) - Company                   |
+| TDS - 194C - Individual      | Payment to Contractors (Individual / HUF) - Individual      |
+| TDS - 194H - Individual      | Commission / Brokerage - Individual                         |
+| TDS - 194I(a) - Company      | Rent on Plant / Machinery - Company                         |
+| TDS - 194I(b) - Individual   | Rent on Land / Building / Furniture / Fitting - Individual  |
+| TDS - 194JA - Company        | Technical Fees - Company                                    |
+| TDS - 194JB - Individual     | Professional Fees - Individual                              |
+| TDS - 194Q - Company         | TDS on Purchase of Goods - Company                          |
+| TDS - 194DA - Individual     | Life Insurance Policy Payout - Individual                   |
+
+
+Note: For new installations only. Existing users have to rename them manually.
 
 ---
 
@@ -131,5 +132,8 @@ All rate slabs in the new `tds_details.json` are set with effective dates of **1
 After updating, verify your Tax Withholding Categories to ensure the new codes and rates look correct for your setup.
 
 ---
+References:
+- https://www.incometaxindia.gov.in/w/section-393-5
+- https://www.incometaxindia.gov.in/documents/d/guest/en-notified-it-rules-2026-20-03-2026-pdf
 
-\*Available in [v16.3.1](https://github.com/resilient-tech/india-compliance/releases/tag/v16.3.1) and [v15.27.1](https://github.com/resilient-tech/india-compliance/releases/tag/v15.27.1).
+\*Available in [v16.3.1](https://github.com/resilient-tech/india-compliance/releases/tag/v16.3.1) and [v15.27.1](https://github.com/resilient-tech/india-compliance/releases/tag/v15.27.1) of India Compliance App.
