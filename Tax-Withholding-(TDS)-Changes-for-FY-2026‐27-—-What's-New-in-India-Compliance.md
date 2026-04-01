@@ -89,6 +89,9 @@ Several **new categories** have been introduced under ITA 2025 that did not exis
 
 A new **read-only field** called **“Old Income Tax Section”** (`old_income_tax_section`) has been added to the Tax Withholding Category form. This stores the pre-FY 2026-27 section code (e.g., 194C, 194H) so you can trace each category back to the old Act for reference during the transition period.
 
+<img width="1615" height="764" alt="image" src="https://github.com/user-attachments/assets/69c45328-e12f-4843-b0bb-5f52b11f3a72" />
+
+
 ---
 
 ## 5. Automatic Migration
@@ -109,7 +112,7 @@ The mapping is context-aware: for example, `194C - Individual` maps to code **10
 
 ## 6. Updated TDS Rates for FY 2026-27
 
-All rate slabs in the new `tds_details.json` are set with effective dates of **1 April 2026 to 31 March 2027**. The rates and thresholds have been updated as per IT Rules 2026.
+All rate slabs in the new `tds_details.json` are set with effective dates of **1 April 2026 to 31 March 2027**. The rates and thresholds have been updated as per the IT Rules 2026.
 
 > **No PAN / Invalid PAN** categories continue to attract a **20% withholding rate** across all sections as before.
 
