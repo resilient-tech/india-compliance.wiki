@@ -25,6 +25,9 @@ The familiar alphabetic TDS sections (194C, 194H, 194J, etc.) under the old Inco
 | 195                       | 1057                | Other NR Payments                                 |
 | 194T                      | 1067                | Partner Remuneration                              |
 
+
+We are using section codes instead of section names as they are easier to maintain and required for reporting.<br>
+ref: https://www.incometaxindia.gov.in/documents/d/guest/en-notified-it-rules-2026-20-03-2026-pdf
 ---
 
 ## 2. New TDS Categories Added
